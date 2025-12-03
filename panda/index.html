@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  food panda</title>
+    <style>
+      body {
+    margin: 0;
+    padding: 0;
+   
+
+    
+    background-image: url('boy2.jpg');
+    background-size: cover;         
+    background-position: center;  
+    background-repeat: no-repeat;  
+    background-attachment: fixed;   
+}
+
+       
+       
+        
+        .container {
+          color: #333;
+          width: 90%;
+        
+          margin: auto;
+        }
+    
+       
+        header {
+          background-color: #fff;
+          border-bottom: 8px solid #9c3c3c;
+          position:fixed;
+         width: 100%;
+         
+
+
+
+
+        }
+        header .header-container {
+          height: 130px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 5px/ 0;
+
+
+
+        }
+
+
+        header .logo img {
+          height:450px;
+        }
+        header nav ul {
+          display: flex;
+          list-style:none;
+        }
+
+
+
+
+
+
+
+
+        header nav ul li {
+          margin-left: 50px;
+        }
+        header nav ul li a {
+          
+          color: #333;
+          font: weight 800px;
+          
+          transition: color 0.2s;
+        }
+        header nav ul li a:hover {
+          color:red;
+        }
+    
+        
+        .hero {
+          background-color: #f8f8f8;
+          padding: 50px 0;
+        }
+
+
+
+
+
+        .hero-content {display: flex;
+          justify-content: space-between;
+          align-items: center;
+          flex-wrap: wrap;
+        }
+
+
+
+
+
+        .hero-left {
+          flex: 1;
+          min-width: 300px;
+        }
+
+
+
+
+        .hero-left h1 {
+          font-size: 2.5rem;
+          margin-bottom: 15px;
+        }
+
+
+
+
+        .hero-left p {
+          margin-bottom: 20px;
+          color: #555;
+        }
+
+
+
+
+
+
+
+        .search-box button :hover{background-color: #e03636; 
+    transform: scale(1.05);    
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2)}
+
+
+
+        .search-box  {
+          display: flex;
+          margin-bottom: 10px;
+        }
+
+        .search-box input {
+          padding: 12px;
+          flex: 1;
+          border: 1px solid #ccc;
+          border-radius: 4px 0 0 4px;
+          outline:#333;
+        }
+
+
+
+
+
+
+
+
+        .search-box button {
+          padding: 12px 25px;
+          background-color : #ff3c3c;
+          color: #fff;
+          border:#0c0a0a;
+          border-radius: 0 4px 4px 0;
+          cursor: pointer;
+          font-weight: 500;
+          
+          
+        }
+        
+        
+        
+    
+        
+        .promo {
+          padding: 40px 0;
+          background-color: #fff;
+        }
+
+
+
+
+
+
+        .promo-cards {display: flex;
+          gap: 20px;
+          flex-wrap: wrap;
+        }
+
+
+
+
+        .promo-card {
+          position: relative;
+          width: calc(50% - 10px);
+          border-radius: 10px;
+          overflow: hidden;
+          cursor: pointer;
+        }
+
+
+
+
+
+
+        .promo-card img {
+          width: 100%;
+          height: 200px;
+          object-fit: cover;
+          transition: transform 0.3s;
+        }
+
+
+
+
+
+        .promo-card:hover img {
+          transform: scale(1.05);
+        }
+        .promo-text {
+          position: absolute;
+          bottom: 15px;
+          left: 15px;
+          color: #fff;
+        }
+
+
+
+
+
+
+        .promo-text h3 {
+          font-size: 1.5rem;
+          font-weight: 700;
+        }
+        .promo-text p {
+          font-size: 1rem;
+        }
+
+
+
+
+
+    
+        .categories {
+          padding: 100px 0;
+          text-align: center;
+          background-color: #e4d0d0;
+        }
+
+
+
+
+
+        .categories h2 {
+          font-size: 2rem;
+          margin-bottom: 50px;
+        }
+
+
+
+
+
+
+        .category-cards {
+          display: flex;
+          justify-content: center;
+          flex-wrap: wrap;
+          gap: 50px;
+        }
+
+
+
+
+        .category-cards .card {
+          width: 200px;
+          border-radius: 10px;
+          overflow: hidden;
+          box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+          cursor: pointer;
+          transition: transform 0.1s;
+        }
+
+
+
+
+
+        .category-cards .card:hover {
+          transform: scale(1.05);
+        }
+
+
+
+
+        .category-cards .card img {
+          width: 100%;
+          height: 150px;
+          object-fit: cover;
+        }
+
+
+
+
+
+        .category-cards .card p {
+          padding: 10px;
+          font-weight: 500;
+        }
+
+
+
+
+    
+      
+        .restaurants {
+          padding: 50px 0;
+          text-align: center;
+        }
+
+
+
+
+        .restaurants h2 {
+          font-size: 2rem;
+          margin-bottom: 30px;
+        }
+
+
+
+
+
+
+        .restaurant-cards {
+          display: flex;
+          justify-content: center;
+          flex-wrap: wrap;
+          gap: 20px;
+        }
+
+
+
+
+        .restaurant-card {
+          width: 250px;
+          border-radius: 10px;
+          overflow: hidden;
+         
+          cursor: pointer;
+          transition: transform 0.1s;
+          background-color: #fff;
+        }
+
+
+
+
+
+        .restaurant-card:hover {
+          transform: scale(1.05);
+        }
+
+
+
+
+
+
+        .restaurant-img {
+          position: relative;
+        }
+        .restaurant-img img {
+          width: 100%;
+          height: 150px;
+          object-fit: cover;
+        }
+        .restaurant-img .badge {
+          position: absolute;
+          top: 10px;
+          left: 10px;
+          background-color: #ff3c3c;
+          color: #fff;
+          padding: 5px 10px;
+          border-radius: 5px;
+          font-size: 0.8rem;
+          font-weight: 500;
+        }
+
+
+
+
+        .restaurant-card h3 {
+          padding: 10px;
+          font-size: 1.2rem;
+        }
+        .restaurant-card p {
+          padding: 0 10px 10px;
+          color: #555;
+        }
+
+
+
+
+
+
+
+        .restaurant-card button {
+          margin: 0 10px 10px 10px;
+          padding: 10px 15px;
+          border: none;
+          background-color: #ff3c3c;
+          color: #fff;
+          border-radius: 5px;
+          cursor: pointer;
+          font-weight: 500;
+          transition: background 0.3s;
+        }
+
+
+
+        .restaurant-card button:hover {
+          background-color: #e03636;
+        }
+
+
+
+
+    
+        
+        @media (max-width: 900px) {
+          .hero-content {
+            flex-direction: column;
+            text-align: center;
+          }
+         
+          header .header-container {
+            flex-direction: column;
+            align-items: flex-start;
+          }
+          header nav ul {
+            flex-direction: column;
+            width: 100%;
+          }
+          header nav ul li {
+            margin-left: 0;
+            margin-top: 10px;
+          }
+          .promo-card {
+            width: 100%;
+          }
+        }
+      </style>
+</head>
+<body>
+    </head>
+    <body>
+    
+      
+      <header>
+        <div class="container header-container">
+          <div class="logo">
+            <img src="panda pic2.png" alt="Foodpanda Logo">
+          </div>
+          <nav>
+            <ul>
+          <li><a href="#">Restaurants</a></li>
+            <li><a href="#">Grocery</a></li>
+          <li><a href="#">Offers</a></li>
+          <li><a href="#">Login</a></li>
+        </ul>
+          </nav>
+        </div>
+      </header>
+    
+      
+      <section class="hero">
+        <div class="container hero-content">
+        <div class="hero-left">
+          <h1>Delivery from your favorite restaurants</h1>
+        <p>Order food online and get it delivered fast and fresh.</p>
+          <div class="search-box">
+          <input type="text" placeholder="Enter your location">
+          <button>Search</button>
+            </div>
+            <p class="subtext">Delivery service for your favorites</p>
+          </div>
+          
+        </div>
+      </section>
+    
+      
+      <section class="promo">
+        <div class="container promo-cards">
+          <div class="promo-card">
+       <img src="promo1.jpg" alt="Promo 1">
+        <div class="promo-text">
+       <h3>Free Delivery</h3>
+        <p>On orders over $20</p>
+            </div>
+          </div>
+          <div class="promo-card">
+            <img src="promo2.jpg" alt="Promo 2">
+            <div class="promo-text">
+         <h3>Discounts</h3>
+        <p>Up to 30% off</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    
+      
+      <section class="categories">
+        <div class="container">
+          <h2>Popular Categories</h2>
+          <div class="category-cards">
+            <div class="card">
+              <img src="pizza.jpg" alt="Pizza">
+              <p>Pizza</p>
+            </div>
+            <div class="card">
+              <img src="burger.jpg" alt="Burgers">
+              <p>Burgers</p>
+            </div>
+            <div class="card">
+              <img src="sushi.jpg" alt="Sushi">
+              <p>Sushi</p>
+            </div>
+            <div class="card">
+           <img src="dessert.jpg" alt="Desserts">
+         <p>Desserts</p>
+            </div>
+          </div>
+        </div>
+         </section>
+    
+      
+         <section class="restaurants">
+         <div class="container">
+          <h2>Featured Restaurants</h2>
+          <div class="restaurant-cards">
+            <div class="restaurant-card">
+              <div class="restaurant-img">
+           <img src="cafe.jpg" alt="Restaurant">
+            <span class="badge">Fast Delivery</span>
+              </div>
+              <h3>Food Panda Cafe</h3>
+              <p>Best food · Top rated</p>
+              <button>Order Now</button>
+              </div>
+            <div class="restaurant-card">
+              <div class="restaurant-img">
+                <img src="sikh pic1.jpg" alt="Restaurant">
+                <span class="badge">Top Rated</span>
+              </div>
+              <h3>Sushi World</h3>
+              <p>Fresh Sushi · Popular</p>
+              <button>Order Now</button>
+              </div>
+              <div class="restaurant-card">
+              <div class="restaurant-img">
+                <img src="pizza.jpg" alt="Restaurant">
+                <span class="badge">Hot & Fresh</span>
+              </div>
+              <h3>Pizza Planet</h3>
+              <p>Delicious pizza · Fast delivery</p>
+              <button>Order Now</button>
+            </div>
+          </div>
+           </div>
+           </section>
+    
+      
+</body>
+</html>
